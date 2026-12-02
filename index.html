@@ -1,0 +1,253 @@
+<html>
+<head>
+    <title>The Horror Corner</title>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: white;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background-color: #111;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: red;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        main {
+            flex: 3;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #151515;
+            padding: 15px;
+        }
+
+        section, article {
+            background-color: #151515;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        h1, h2, h3 {
+            color: #FF0000;
+        }
+
+        p {
+            color: white;
+        }
+
+        button {
+            background-color: #FF0000;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        .comment {
+            background-color: #222;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 20px;
+        }
+
+        textarea {
+            background-color: #222;
+            color: white;
+            padding: 10px;
+            border: 1px solid red;
+        }
+
+        input {
+            background-color: #222;
+            color: white;
+            padding: 10px;
+            border: 1px solid red;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>The Horror Corner</h1>
+        <p>A Place for Horror Fans</p>
+
+        <nav>
+            <a href="#blog">Blog</a>
+            <a href="#forum">Forum</a>
+            <a href="#lore">Lore</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <br>
+        <input type="text" placeholder="Search posts">
+        <button>Log In</button>
+        <button>Join</button>
+    </header>
+
+    <div class="container">
+
+        <main>
+
+            <!-- Blog Post -->
+            <article id="blog">
+                <h2>Why the Mimics in Vita Carnis Feel So Wrong</h2>
+
+                <p>Posted by Mimic_Lover | December 2, 2026</p>
+
+                <img src="images (2).jfif"
+                     alt="Blog image" width="100%">
+
+                <h3>The Almost Is the Problem</h3>
+
+                <p>
+                   PLACEHOLDER TEXT
+
+                </p>
+
+                <h3>Why Are They So Creepy?</h3>
+
+                <p>
+                   PLACEHOLDER TEXT
+
+                </p>
+
+                <h3>Final Thoughts</h3>
+
+                <p>
+                    PLACEHOLDER TEXT
+                </p>
+
+                <button>Like</button>
+                <button>Share</button>
+                <button>Save</button>
+            </article>
+
+            <!-- Comments -->
+            <section id="comments">
+                <h2>Comments</h2>
+
+                <div class="comment">
+                    <b>static_kid</b>
+                    <p>The Mimics are honestly terrifying.</p>
+                </div>
+
+                <div class="comment">
+                    <b>tapeheadz</b>
+                    <p>I never noticed how creepy the narrator sounds.</p>
+                </div>
+
+                <div class="comment">
+                    <b>Shadow warrior</b>
+                    <p>The old VHS style makes everything scarier.</p>
+                </div>
+
+                <h3>Add a Comment</h3>
+                <textarea placeholder="Write a comment..." rows="4" cols="40"></textarea>
+                <br>
+                <button>Post Comment</button>
+            </section>
+
+            <!-- Forum -->
+            <section id="forum">
+                <h2>Forum</h2>
+                <p>Choose a board to join the discussion.</p>
+
+                <div class="comment">
+                    <h3>General Discussion</h3>
+                    <p>Talk about horror movies and new videos.</p>
+                    <p>128 Threads</p>
+                </div>
+
+                <div class="comment">
+                    <h3>Creature Talk</h3>
+                    <p>Discuss monsters and other creatures.</p>
+                    <p>96 Threads</p>
+                </div>
+
+                <div class="comment">
+                    <h3>Theories and Lore</h3>
+                    <p>Share your horror theories.</p>
+                    <p>74 Threads</p>
+                </div>
+
+                <div class="comment">
+                    <h3>Fan Art and Edits</h3>
+                    <p>Share drawings, edits, and fan projects.</p>
+                    <p>57 Threads</p>
+                </div>
+
+                <button>New Thread</button>
+            </section>
+
+        </main>
+
+        <!-- Sidebar -->
+        <aside id="about">
+            <h2>About</h2>
+            <p>
+                The Horror Corner is a website for people
+                who enjoy horror movies, games, stories,
+                and creepy creatures.
+            </p>
+
+            <hr>
+
+            <h2 id="lore">Categories</h2>
+            <p>Analysis</p>
+            <p>Creature Talk</p>
+            <p>Theories</p>
+            <p>Horror Reviews</p>
+
+            <hr>
+
+            <h2>Recent Posts</h2>
+            <p>Scariest Horror Creatures</p>
+            <p>Best Horror Theories</p>
+            <p>Horror Fan Art</p>
+
+            <hr>
+
+            <h2>Join the Forum</h2>
+            <p>Create an account to join discussions.</p>
+            <button>Create Account</button>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>The Horror Corner</p>
+        <p>A Community for Horror Fans</p>
+    </footer>
+
+</body>
+</html>
